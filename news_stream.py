@@ -22,7 +22,7 @@ sender_password = os.getenv("SENDER_PASSWORD", "")
 smtp_server = "smtp.gmail.com"
 smtp_port = 587
 sender_email = "hexabytes2024@gmail.com" 
-sender_password = "voan kkoj dntd jfjk"  
+sender_password = "your_new_app_password"  
 def load_news_data(file_path):
     with open(file_path, "r", encoding="utf-8") as file:
         return json.load(file)
